@@ -1,16 +1,36 @@
-## Hi there 👋
+# 🌑 Ghost Mode: [BAKER] 
 
-<!--
-**gostyy8/gostyy8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> **Investigator in Training | High School Senior | Aspiring DFIR Specialist**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🕵️‍♂️ Digital Forensics & Incident Response
+* **Focus:** Memory Analysis, Network Traffic, and Cyber Criminology.
+* **Current Lab:** [View my Portfolio](https://gostyy8.github.io/gostyy-portfolio/)
+* **Goal:** Building a legacy of technical excellence and discipline.
+
+---
+
+### 🛠️ Technical Toolkit
+![My Skills](https://skillicons.dev/icons?i=py,html,css,git,linux,vscode&theme=dark)
+
+---
+
+### 📊 System Stats
+| Activity | Level |
+| :--- | :--- |
+| **Physics & Math** | Intensive Prep (80 Days to Final) |
+| **Cybersecurity** | Fundamentals & DFIR Exploration |
+| **Media** | Video Montage & Pixel Art |
+
+---
+
+### 🌀 Connection Points
+- **X:** [@gostyy8](https://x.com/gostyy8)
+- **Status:** *Decoding digital motives and neutralizing threats.*
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=gostyy&show_icons=true&theme=tokyonight&hide_border=true" alt="Stats" />
+</p>
