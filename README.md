@@ -1,4 +1,4 @@
-# 🌑 Ghost Mode: [BAKER] 
+# 🌑 gostyy: [BAKER] 
 
 > **Investigator in Training | High School Senior | Aspiring DFIR Specialist**
 
