@@ -18,7 +18,7 @@
 
 ### 📊 System Stats
 | Activity | Level |
-| :--- | :--- |
+| :---: | :---: |
 | **Physics & Math** | Intensive Prep (80 Days to Final) |
 | **Cybersecurity** | Fundamentals & DFIR Exploration |
 | **Media** | Video Montage & Pixel Art |
