@@ -17,11 +17,11 @@
 ---
 
 ### 📊 System Stats
-| Activity | Level |
+| Focus / Status | Domain |
 | :---: | :---: |
-| **Physics & Math** | Intensive Prep (80 Days to Final) |
-| **Cybersecurity** | Fundamentals & DFIR Exploration |
-| **Media** | Video Montage & Pixel Art |
+| **Digital Forensics & Incident Response (DFIR)** | Core Field |
+| **ESP32 Security & Embedded Systems** | Hardware & IoT |
+| **Python Automation & Security Tooling** | Development |
 
 ---
 
