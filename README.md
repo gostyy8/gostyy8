@@ -1,6 +1,6 @@
 # 🌑 gostyy: [ABOUBAKER] 
 
-> **Investigator in Training | High School Senior | Aspiring DFIR Specialist**
+> **Investigator in Training | Nano Tech Student | Cyber Security Researcher | Aspiring DFIR Specialist**
 
 ---
 
